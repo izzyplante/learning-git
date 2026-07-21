@@ -15,6 +15,8 @@ Here are three traps to start. Read them, then add your own at the bottom.
 Add one trap you've actually run into. Give it a short name and one plain sentence.
 
 - **(your trap name).** What it looks like, in your own words.
+- Go fast
+- Skip lunch - there's no time
 
 ---
 
